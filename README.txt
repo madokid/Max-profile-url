@@ -1,11 +1,11 @@
 Adoki, Maxwell Dagogo — Portfolio & Curriculum Vitae Archive
 
 Contents:
-- index.html, src/, public/   Complete React + TypeScript + Tailwind portfolio website source & photos
+- server.ts                    Express production & ZIP server
+- index.html, src/, public/    Complete React + TypeScript + Tailwind portfolio website source & photos
+- package.json, tsconfig.json, vite.config.ts, metadata.json, .env.example, .gitignore
 - CV-Adoki-Maxwell-Dagogo.txt  Plain-text Curriculum Vitae
-- package.json                 Project dependencies and scripts
 
-Local Preview:
-1. npm install
-2. npm run build
-3. npm run start
+Local & Render Deployment:
+1. Build: npm install && npm run build
+2. Start: NODE_ENV=production npm start
