@@ -133,6 +133,21 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Worked within distributed project workflows using GitHub, Slack, Google Docs, Terminal and CorelDRAW.',
     ],
     stack: ['GitHub', 'Slack', 'Google Docs', 'Terminal', 'CorelDRAW'],
+  },  {
+    id: 'bereton-computer-club',
+    role: 'Member, Computer Club',
+    organization: 'Bereton College',
+    location: 'Port Harcourt, Rivers State',
+    mode: 'Campus',
+    period: '2000–2004',
+    category: 'community',
+    kind: 'Volunteer & Early Career',
+    highlights: [
+      'Practised Microsoft Disk Operating System (MS-DOS) command-line fundamentals.',
+      'Applied Microsoft PowerPoint and Corel graphics skills to design personal technical projects.',
+      'Engaged in analytical desktop games to develop problem-solving and mental agility.',
+    ],
+    stack: ['MS-DOS', 'Microsoft PowerPoint', 'Corel graphics', 'Analytical desktop games'],
   },
 ];
 
