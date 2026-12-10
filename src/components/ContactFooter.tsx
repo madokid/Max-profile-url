@@ -111,8 +111,7 @@ export function ContactFooter() {
                   Ready for engineering, AI, and advisory opportunities.
                 </h2>
                 <p className="text-sm text-zinc-600 leading-relaxed">
-                  {PROFILE.referencesNote} Reach out directly by phone or email, or share this live
-                  portfolio URL with hiring managers and teams.
+                  For software, AI engineering and technology opportunities, reach out directly by phone or email, or share this portfolio URL with hiring teams.
                 </p>
               </div>
             </div>

@@ -65,73 +65,77 @@ function collectPortfolioFiles(): { relativePath: string; absolutePath: string; 
   return collected;
 }
 
-const CV_TEXT_CONTENT = `ADOKI, MAXWELL DAGOGO
-Phone: +2347031510577
-Email: maxwelladoki@yahoo.com
-Location: Port Harcourt, Rivers State, Nigeria
+const CV_TEXT_CONTENT = `ADOKI MAXWELL DAGOGO
+JUNIOR AI ENGINEER | PYTHON & GO DEVELOPER | SOFTWARE APPLICATIONS
+Port Harcourt, Rivers State, Nigeria | +234 703 151 0577 | maxwelladoki@yahoo.com
 
-PROFESSIONAL SUMMARY
-To work in a challenging organization where career development is encouraged and professionalism enhanced.
-- Good collaborative skills
-- Microsoft Office / Resume compliant
-- Health Safety and Environment (HSE) skills
-- Good marketing and leadership skills
-- Software development (Python, Golang, HTML, SQL, VS Code, Terminal, GitHub, Gitea)
-- Web hosting and deployment skills
-- Ability to work under pressure with minimum supervision
-- Visual study and quick learning skills
-- Adobe and Canva graphics skills
-- Slack software compliant
-- Artificial Intelligence prompting skills
-- Debugging and software testing skills
+PROFESSIONAL PROFILE
+Junior AI Engineering and Software Development professional with practical project exposure across Python, Go, API-oriented application development, frontend/backend workflows, debugging, software testing and collaborative engineering. Experienced in applying AI-assisted workflows to business operations, including insurance information processing, customer-data organisation, digital content development and client support. Participated in project-based engineering training and collaborative application development, with exposure to requirements interpretation, task decomposition, implementation workflows, iterative debugging, validation and version control. Combines software-development experience with corporate business operations and a B.Sc. scientific background.
 
-WORK EXPERIENCE
-1. In-Person AI Engineering Intern — Talent Nation, Nigeria (July 2026)
-   - Learning by studying Artificial Intelligence and earning according to progression.
-   - Project-based assessment utilizing backend and frontend build tools.
-   - Problem-sharing for problem-solving techniques via interpersonal collaboration.
-   - Joined a team to build an Application Programming Interface (API) key generator.
-   - Prompting Gemini, ChatGPT, and Claude AI for learning.
-   - Utilizing Python, HTML, CSS, React Native, JavaScript, APIs, data structures, and packages.
+TECHNICAL COMPETENCIES
+Programming: Python, Go, JavaScript.
+Web & application: React Native, HTML, CSS, API concepts, data structures.
+Engineering workflows: Requirements interpretation, task decomposition, workflow planning, iterative implementation, debugging, testing, validation, version control and peer collaboration.
+Developer tools: VS Code, terminal, GitHub, Gitea.
+Applied AI tools: ChatGPT, Gemini AI, WhatsApp AI Agent, Claude-assisted technical learning.
+Business data & systems: Microsoft Excel, Microsoft Word, CRM, Policy Administration System (PAS), Leadway Sales App.
+Visual communication: CorelDRAW, Canva, Adobe tools, promotional flyer development.
 
-2. Hybrid Insurance Advisor & Client Acquisition Officer — Leadway Assurance Ltd., Rivers State (2021 – Present)
-   - Embarked on corporate sales of Insurance policies and pension plans.
-   - Rendered technical assistance on how to use the Leadway Sales Application.
-   - Utilized CRM tools for product showcase to prospects.
-   - Utilized Policy Administration System (PAS), SaaS, Cloud-based UCaaS (Zoom, Google Teams), and Leadway Sales App.
-   - Engaged in wealth protection planning for key clients and general pension/insurance consultancy.
+PROFESSIONAL EXPERIENCE
 
-3. Remote Graphics Artist / Project Intern — Google by Andela (2018 – 2020)
-   - Participated in backend graphics designs for Facebook Developer Circles.
-   - Collaborated in a team to build a COVID-19 estimator.
-   - Utilized Slack, GitHub, MS-DOS, Terminal, CorelDraw, social media, and Google Docs.
+TALENT NATION, NIGERIA | In-Person AI Engineering Intern | July 2026
+- Interpreted project briefs and progression-based practical tasks, breaking development objectives into manageable engineering activities.
+- Investigated programming concepts, application requirements and technical issues using documentation and AI-assisted learning workflows.
+- Collaborated on a team-built API Key Generator, participating in workflow planning, API-related discussions and frontend/backend coordination.
+- Applied Python, JavaScript, React Native, HTML and CSS during practical development exercises and project assessments.
+- Participated in iterative problem-solving, debugging discussions, peer review and task validation within a collaborative engineering cohort.
+Tools: Python, JavaScript, React Native, HTML/CSS, API concepts, VS Code, ChatGPT, Gemini, Claude.
 
-VOLUNTEER & EARLY WORK EXPERIENCE
-- Trader / Creator — Binance Cryptocurrency Application (2021 – 2026)
-- Project Student — Learn2Earn Trials, Nigeria (March 2026): Go programming language, Gitea, VS Code, Terminal IDEs, hackathons
-- Account Opening Agent (Contract) — Owajima Amah (Access Bank Plc.) (2011)
-- Member, Computer Club — Bereton College, Port Harcourt, Rivers State (2011)
+LEADWAY ASSURANCE LTD. | Hybrid Insurance Advisor & Client Acquisition Officer | Rivers State, Nigeria | 2021–Present
+- Analysed client insurance and pension requirements, translated business needs into product information and supported wealth-protection consultations.
+- Supported digital business workflows through the Leadway Sales Application, CRM tools and Policy Administration System (PAS), including product presentation and customer onboarding assistance.
+- Applied ChatGPT and Gemini AI to research, structure, draft and refine insurance-related information and promotional communication.
+- Developed and refined promotional flyer content by combining AI-assisted copy development with graphic-design tools and visual layout workflows.
+- Structured complex customer information into Microsoft Excel spreadsheets and Word documents through categorisation, formatting and document organisation for clearer review and retrieval.
+- Used a WhatsApp AI Agent alongside ChatGPT and Gemini AI to support routine information processing and customer communication tasks.
+- Reviewed AI-assisted outputs for clarity, relevance and professional suitability before using them in business workflows.
+Tools: ChatGPT, Gemini AI, WhatsApp AI Agent, Excel, Word, CRM, PAS, Leadway Sales App, Zoom, Google Teams.
+
+LEARN2EARN TRIALS, NIGERIA | Go Programming Project Student | March 2026
+- Analysed programming problem statements and decomposed them into logical implementation steps.
+- Implemented solutions to intensive Go programming exercises using VS Code and terminal-based workflows.
+- Executed programs, investigated errors, debugged code and refined solutions against expected behaviour.
+- Collaborated in four-person engineering quads, sharing technical findings and coordinating development tasks through Gitea version control.
+- Participated in coding and hackathon challenges focused on structured implementation, iterative problem-solving and peer debugging.
+Tools: Go, Gitea, VS Code, terminal, debugging and collaborative development.
+
+GOOGLE BY ANDELA | Remote Graphics Artist / Project Intern | 2018–2020
+- Collaborated on a COVID-19 Estimator initiative for the Facebook/Andela #BuildforSDG Challenge, contributing graphics and visual communication rather than claiming ownership of its predictive model.
+- Prepared visual communication assets supporting Facebook Developer Circles activities.
+- Worked within distributed project workflows using GitHub, Slack, Google Docs, Terminal and CorelDRAW.
+
+SELECTED PROJECT EXPERIENCE
+API KEY GENERATOR — TALENT NATION (2026)
+Collaborative application project. Participated in project task interpretation, workflow planning, API-related discussions, frontend/backend coordination and iterative team problem-solving.
+
+GO PROGRAMMING PISCINE & HACKATHON QUADS — LEARN2EARN TRIALS (2026)
+Project-based Go programming practice involving problem decomposition, implementation, execution, debugging, solution refinement and Gitea-based team collaboration.
+
+COVID-19 ESTIMATOR & #BUILDFORSDG GRAPHICS — FACEBOOK/ANDELA (2018–2020)
+Collaborative technology initiative. Contributed visual communication and graphics; no individual ownership of predictive modelling is claimed.
 
 EDUCATION
-- B.Sc. in Microbiology — University of Port Harcourt (2006 – 2010)
-- West African Examination Council / NECO — Bereton College, Port Harcourt (1998 – 2004)
-- First School Leaving Certificate — Bereton Montessori Nursery and Primary School, PHC (1990 – 1997)
+B.Sc. Microbiology — University of Port Harcourt, Nigeria | 2006–2010
 
-PROFESSIONAL TRAININGS / CERTIFICATIONS
-- Multimedia Certificate, NIIT (2025)
-- Chartered Insurance Institute of Nigeria (CIIN) (2022)
-- Certificate of Participation, Facebook/Andela #BuildforSDG Challenge (2020)
-- CyberDiplomacy Certificate of Completion, United Nations (2020)
-- COVID-19 Certificate, Mohammed Bin Rashid University of Medicine (2020)
-- Associate Member African Business School (Am.ABS) (2016)
-- Health Safety and Environment Certificate (HSE III) (2016)
-- Certified Associate in Project Management (CAPM) (2016)
-- National Youth Service Corps Certificate (NYSC) (2014)
-- Award of Merit, Niger State Governorship Board (2014)
-- Certificate of Achievement, Project Citizen (CIVITAS, US Dept. of State) (2000)
+SELECTED CERTIFICATIONS
+Multimedia Certificate — NIIT (2025)
+Chartered Insurance Institute of Nigeria (CIIN) (2022)
+Certificate of Participation — Facebook/Andela #BuildforSDG Challenge (2020)
+CyberDiplomacy Certificate of Completion — United Nations (2020)
+COVID-19 Certificate — Mohammed Bin Rashid University of Medicine (2020)
 
-REFERENCES
-Available upon request.
+CURRENT TECHNICAL DEVELOPMENT
+Python-based machine learning; document processing and retrieval-augmented generation concepts; FastAPI-based application development; model evaluation and deployment practices. These are development areas and are not presented as completed production experience.
 `;
 
 const README_CONTENT = `Adoki, Maxwell Dagogo — Portfolio & Curriculum Vitae Archive
@@ -140,7 +144,8 @@ Contents:
 - server.ts                    Express production & ZIP server
 - index.html, src/, public/    Complete React + TypeScript + Tailwind portfolio website source & photos
 - package.json, tsconfig.json, vite.config.ts, metadata.json, .env.example, .gitignore
-- CV-Adoki-Maxwell-Dagogo.txt  Plain-text Curriculum Vitae
+- CV-Adoki-Maxwell-Dagogo.txt  Updated technical Curriculum Vitae
+- public/Adoki-Maxwell-Dagogo-CV.pdf and .docx  Downloadable CV formats
 
 Local & Render Deployment:
 1. Build: npm install && npm run build

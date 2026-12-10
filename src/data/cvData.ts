@@ -2,475 +2,171 @@ export type ExperienceCategory = 'engineering' | 'finance' | 'community';
 export type CertificationCategory = 'tech' | 'finance' | 'leadership';
 
 export interface ExperienceItem {
-  id: string;
-  role: string;
-  organization: string;
-  location: string;
+  id: string; role: string; organization: string; location: string;
   mode: 'In-Person' | 'Hybrid' | 'Remote' | 'Contract' | 'Campus';
-  period: string;
-  category: ExperienceCategory;
+  period: string; category: ExperienceCategory;
   kind: 'Work Experience' | 'Volunteer & Early Career';
-  highlights: string[];
-  stack: string[];
+  highlights: string[]; stack: string[];
 }
-
 export interface ProjectItem {
-  id: string;
-  title: string;
-  organization: string;
-  year: string;
-  discipline: string;
-  summary: string;
-  image?: string;
-  imageAlt?: string;
-  variant: 'featured' | 'standard' | 'architectural';
-  accentTag: string;
-  tools: string[];
-  outcomes: string[];
+  id: string; title: string; organization: string; year: string; discipline: string;
+  summary: string; image?: string; imageAlt?: string;
+  variant: 'featured' | 'standard' | 'architectural'; accentTag: string;
+  tools: string[]; outcomes: string[];
 }
-
-export interface SkillGroup {
-  id: string;
-  title: string;
-  subtitle: string;
-  items: string[];
-}
-
-export interface EducationItem {
-  id: string;
-  degree: string;
-  institution: string;
-  period: string;
-  location: string;
-}
-
-export interface CertificationItem {
-  id: string;
-  title: string;
-  issuer: string;
-  year: string;
-  category: CertificationCategory;
-}
+export interface SkillGroup { id: string; title: string; subtitle: string; items: string[]; }
+export interface EducationItem { id: string; degree: string; institution: string; period: string; location: string; }
+export interface CertificationItem { id: string; title: string; issuer: string; year: string; category: CertificationCategory; }
 
 export const PROFILE = {
-  fullName: 'Adoki, Maxwell Dagogo',
-  shortName: 'Maxwell Adoki',
-  headline: 'Engineering AI systems, Go software, and trusted wealth protection.',
-  subheadline:
-    'To work in a challenging organization where career development is encouraged and professionalism enhanced.',
-  roleSummary: 'AI Engineering Intern · Go & Python Developer · Hybrid Insurance Advisor',
-  phone: '+2347031510577',
-  phoneDisplay: '+234 703 151 0577',
-  email: 'maxwelladoki@yahoo.com',
-  location: 'Port Harcourt, Rivers State, Nigeria',
+  fullName: 'Adoki, Maxwell Dagogo', shortName: 'Maxwell Adoki',
+  headline: 'Junior AI Engineer · Python & Go Developer',
+  subheadline: 'Building practical software solutions through structured problem-solving, collaborative engineering and applied AI workflows.',
+  roleSummary: 'Junior AI Engineer · Python & Go Developer · Software Applications',
+  phone: '+2347031510577', phoneDisplay: '+234 703 151 0577',
+  email: 'maxwelladoki@yahoo.com', location: 'Port Harcourt, Rivers State, Nigeria',
   portraitImage: '/assets/aistudio/20260619_231421_8ae7f5f5.jpg',
   portraitImageAlt: 'Portrait photograph of Adoki, Maxwell Dagogo',
   heroImage: '/src/assets/images/maxwell_coding_refined_1796773346304.jpg',
-  heroImageAlt: 'Adoki, Maxwell Dagogo working intently at his laptop in a daylight workspace',
+  heroImageAlt: 'Adoki, Maxwell Dagogo working at his laptop in a daylight workspace',
   advisoryImage: '/src/assets/images/maxwell_advisory_refined_1796773346338.jpg',
-  advisoryImageAlt: 'Adoki, Maxwell Dagogo seated at his desk with laptop and mouse during corporate advisory work',
-  referencesNote: 'References available upon request.',
+  advisoryImageAlt: 'Adoki, Maxwell Dagogo seated at his desk with laptop during advisory work',
 };
 
 export const CAREER_METRICS = [
-  {
-    value: '2018–2026',
-    label: 'Software, AI & Design Progression',
-    detail: 'Andela · Learn2Earn · Talent Nation',
-  },
-  {
-    value: '5+ Years',
-    label: 'Corporate Insurance & SaaS Advisory',
-    detail: 'Leadway Assurance Ltd., Rivers State',
-  },
-  {
-    value: '11',
-    label: 'Professional Certifications & Honors',
-    detail: 'NIIT · CIIN · UN · CAPM · HSE III',
-  },
-  {
-    value: 'B.Sc.',
-    label: 'Microbiology Foundation',
-    detail: 'University of Port Harcourt (2010)',
-  },
+  { value: '2018–2026', label: 'Technology & Project Experience', detail: 'Andela · Learn2Earn · Talent Nation' },
+  { value: '2021–Now', label: 'Insurance & Digital Operations', detail: 'Leadway Assurance Ltd.' },
+  { value: '3', label: 'Featured Collaborative Projects', detail: 'API Key Generator · Go Piscine · COVID-19 Estimator' },
+  { value: 'B.Sc.', label: 'Scientific Academic Foundation', detail: 'University of Port Harcourt' },
 ];
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: 'api-key-generator',
-    title: 'API Key Generator & AI Build Pipeline',
-    organization: 'Talent Nation, Nigeria',
-    year: 'July 2026',
-    discipline: 'AI Engineering · Backend & Frontend',
-    summary:
-      'Collaborated in an in-person engineering cohort to design and build an Application Programming Interface (API) key generator while completing project-based full-stack assessments.',
+    id: 'api-key-generator', title: 'API Key Generator', organization: 'Talent Nation, Nigeria', year: 'July 2026',
+    discipline: 'Application Engineering · API Workflows',
+    summary: 'Collaborative team project to develop an API key generator as part of practical AI Engineering training.',
     image: '/src/assets/images/project_api_keygen_1796771625281.jpg',
-    imageAlt: 'Technical isometric rendering of a cryptographic API key generation pipeline',
-    variant: 'featured',
-    accentTag: 'Featured Engineering',
-    tools: ['Python', 'JavaScript', 'React Native', 'HTML & CSS', 'APIs', 'Gemini / Claude / ChatGPT'],
+    imageAlt: 'Technical illustration representing an API key generation workflow',
+    variant: 'featured', accentTag: 'Collaborative Engineering',
+    tools: ['Python', 'JavaScript', 'React Native', 'HTML', 'CSS', 'API Concepts'],
     outcomes: [
-      'Built an API key generator within a collaborative problem-sharing engineering team.',
-      'Applied Python, JavaScript, React Native, HTML/CSS, and structured data packages to daily technical tasks.',
-      'Combined structured prompting across Gemini, ChatGPT, and Claude to accelerate backend and frontend delivery.',
+      'Translated project instructions into development tasks and coordinated work within a shared engineering team.',
+      'Participated in application workflow planning and frontend/backend development discussions.',
+      'Applied iterative technical investigation, AI-assisted learning and collaborative problem-solving during project work.',
     ],
   },
   {
-    id: 'golang-piscine',
-    title: 'Go Language Piscine & Hackathon Quads',
-    organization: 'Learn2Earn Trials, Nigeria',
-    year: 'March 2026',
-    discipline: 'Systems Programming · Collaborative Quads',
-    summary:
-      'Solved intensive piscine engineering challenges and shipped team software projects in Go (Golang) inside competitive hackathon sprints.',
+    id: 'golang-piscine', title: 'Go Programming Piscine & Hackathon Quads', organization: 'Learn2Earn Trials, Nigeria', year: 'March 2026',
+    discipline: 'Go Programming · Algorithmic Problem-Solving',
+    summary: 'Project-based Go programming practice and collaborative hackathon work using terminal-first development and version control.',
     image: '/src/assets/images/project_golang_piscine_1796771626195.jpg',
-    imageAlt: 'Go concurrency architecture schematics and minimalist mechanical keyboard on concrete desk',
-    variant: 'standard',
-    accentTag: 'Golang Systems',
-    tools: ['Golang (Go)', 'Gitea', 'VS Code', 'Terminal IDE', 'Debugging & Testing'],
+    imageAlt: 'Go programming workspace and development schematics',
+    variant: 'standard', accentTag: 'Go Development',
+    tools: ['Golang', 'Gitea', 'VS Code', 'Terminal', 'Debugging'],
     outcomes: [
-      'Engineered solutions for multi-stage piscine programming assignments under strict sprint deadlines.',
-      'Collaborated in four-person engineering quads using Gitea version control and terminal-first workflows.',
-      'Competed in coding hackathon challenges emphasizing clean modular logic and peer debugging.',
+      'Decomposed multi-stage programming challenges into logical steps before implementation.',
+      'Executed and debugged Go programs, reviewed unexpected behaviour and refined solutions.',
+      'Collaborated in four-person engineering quads using Gitea-based version-control workflows.',
     ],
   },
   {
-    id: 'covid-estimator',
-    title: 'COVID-19 Epidemiological Estimator & SDG Graphics',
-    organization: 'Google by Andela · Facebook Developer Circles',
-    year: '2018 – 2020',
-    discipline: 'Web Modeling · Developer Community Design',
-    summary:
-      'Collaborated remotely in an engineering squad to build a COVID-19 impact estimator for the #BuildforSDG Challenge alongside backend graphics work for Facebook Developer Circles.',
+    id: 'covid-estimator', title: 'COVID-19 Estimator & #BuildforSDG Graphics', organization: 'Facebook / Andela · Developer Circles', year: '2018–2020',
+    discipline: 'Collaborative Technology Project · Visual Communication',
+    summary: 'Contributed graphics and visual communication to a collaborative COVID-19 Estimator initiative under the Facebook/Andela #BuildforSDG Challenge.',
     image: '/src/assets/images/project_covid_estimator_1796771626235.jpg',
-    imageAlt: 'Epidemiological estimator and predictive analytics interface on dark matte display',
-    variant: 'standard',
-    accentTag: 'BuildforSDG',
-    tools: ['GitHub', 'Slack', 'CorelDraw', 'Terminal', 'Google Docs', 'MS-DOS'],
+    imageAlt: 'COVID-19 estimator project visual',
+    variant: 'standard', accentTag: 'BuildforSDG',
+    tools: ['GitHub', 'Slack', 'Google Docs', 'CorelDRAW', 'Terminal'],
     outcomes: [
-      'Delivered team-built COVID-19 estimator workflows under the Facebook/Andela #BuildforSDG Challenge.',
-      'Produced backend graphics and visual communication assets for Facebook Developer Circles.',
-      'Coordinated distributed software delivery across Slack, GitHub, and Google Docs.',
-    ],
-  },
-  {
-    id: 'leadway-pas-crm',
-    title: 'Enterprise Insurance Advisory, PAS & Sales App Enablement',
-    organization: 'Leadway Assurance Ltd., Rivers State',
-    year: '2021 – Present',
-    discipline: 'Fintech SaaS · Wealth Protection',
-    summary:
-      'Bridging corporate client acquisition with Policy Administration Systems (PAS), CRM workflows, and technical enablement on the Leadway Sales Application.',
-    variant: 'architectural',
-    accentTag: 'Corporate SaaS',
-    tools: ['Leadway Sales App', 'PAS', 'CRM Systems', 'UCaaS (Zoom, Google Teams)', 'Wealth Planning'],
-    outcomes: [
-      'Led corporate sales of insurance policies and structured pension plans for key accounts.',
-      'Provided hands-on technical assistance for staff and clients adopting the Leadway Sales Application.',
-      'Orchestrated remote and hybrid engagements across CRM, PAS, Zoom, and Google Teams.',
-    ],
-  },
-  {
-    id: 'binance-creator',
-    title: 'Cryptocurrency Broadcast Analysis & User Onboarding',
-    organization: 'Binance Cryptocurrency Application',
-    year: '2021 – 2026',
-    discipline: 'Digital Markets · Community Education',
-    summary:
-      'Active trader, creator, and analyst contributing live broadcast commentary and guiding users on compliant navigation within the Binance ecosystem.',
-    variant: 'architectural',
-    accentTag: 'Digital Assets',
-    tools: ['Binance App', 'Live Broadcasts', 'Market Analysis', 'Community Guides'],
-    outcomes: [
-      'Participated as listener and financial analyst in live broadcasts while strictly observing platform rules.',
-      'Guided readers and listeners through Binance workflows to optimize account utility safely.',
-      'Maintained active participation across community reward campaigns and analytical sessions.',
+      'Supported project communication by preparing graphics and visual assets for a collaborative technology initiative.',
+      'Coordinated project-related work through distributed collaboration tools.',
+      'Contributed visual communication for Facebook Developer Circles activities.',
     ],
   },
 ];
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
-    id: 'talent-nation',
-    role: 'AI Engineering Intern',
-    organization: 'Talent Nation',
-    location: 'Nigeria',
-    mode: 'In-Person',
-    period: 'July 2026',
-    category: 'engineering',
-    kind: 'Work Experience',
+    id: 'talent-nation', role: 'AI Engineering Intern', organization: 'Talent Nation', location: 'Nigeria',
+    mode: 'In-Person', period: 'July 2026', category: 'engineering', kind: 'Work Experience',
     highlights: [
-      'Studied Artificial Intelligence with progression-based practical assessments across backend and frontend build tools.',
-      'Practiced structured problem-sharing and interpersonal collaboration to resolve daily engineering challenges.',
-      'Joined a team to build an Application Programming Interface (API) key generator.',
-      'Applied targeted AI prompting across Gemini, ChatGPT, and Claude for accelerated technical learning.',
-      'Utilized Python, HTML, CSS, React Native, JavaScript, APIs, data structures, and software packages.',
+      'Interpreted project briefs and progression-based practical tasks, breaking development objectives into manageable engineering activities.',
+      'Investigated programming concepts, application requirements and technical issues using documentation and AI-assisted learning workflows.',
+      'Collaborated on a team-built API Key Generator, participating in workflow planning, API-related discussions and frontend/backend coordination.',
+      'Applied Python, JavaScript, React Native, HTML and CSS during practical development exercises and project assessments.',
+      'Participated in iterative problem-solving, debugging discussions, peer review and task validation within a collaborative engineering cohort.',
     ],
-    stack: ['Python', 'JavaScript', 'React Native', 'HTML/CSS', 'APIs', 'Gemini · ChatGPT · Claude'],
+    stack: ['Python', 'JavaScript', 'React Native', 'HTML/CSS', 'API Concepts', 'VS Code', 'ChatGPT', 'Gemini', 'Claude'],
   },
   {
-    id: 'leadway-assurance',
-    role: 'Insurance Advisor & Client Acquisition Officer',
-    organization: 'Leadway Assurance Ltd.',
-    location: 'Rivers State, Nigeria',
-    mode: 'Hybrid',
-    period: '2021 – Present',
-    category: 'finance',
-    kind: 'Work Experience',
+    id: 'leadway-assurance', role: 'Hybrid Insurance Advisor & Client Acquisition Officer', organization: 'Leadway Assurance Ltd.',
+    location: 'Rivers State, Nigeria', mode: 'Hybrid', period: '2021–Present', category: 'finance', kind: 'Work Experience',
     highlights: [
-      'Drove corporate sales of insurance policies and structured pension plans across key client accounts.',
-      'Provided technical assistance to colleagues and clients using the Leadway Sales Application and supported CRM-based product presentations.',
-      'Used ChatGPT and Gemini AI to assist with drafting and refining promotional copy and flyer content for insurance-product communication.',
-      'Used AI-assisted workflows, including ChatGPT, Gemini AI and a WhatsApp AI Agent, to support routine information processing and customer communication.',
-      'Organised complex customer information into structured Microsoft Excel spreadsheets and Word documents, improving readability and document retrieval.',
-      'Worked with Policy Administration System (PAS), SaaS tools, Zoom and Google Teams while providing wealth-protection and pension/insurance consultancy.',
+      'Analysed client insurance and pension requirements, translated business needs into product information and supported wealth-protection consultations.',
+      'Supported digital business workflows through the Leadway Sales Application, CRM tools and Policy Administration System (PAS), including product presentation and customer onboarding assistance.',
+      'Applied ChatGPT and Gemini AI to research, structure, draft and refine insurance-related information and promotional communication.',
+      'Developed and refined promotional flyer content by combining AI-assisted copy development with graphic-design tools and visual layout workflows.',
+      'Structured complex customer information into Microsoft Excel spreadsheets and Word documents through categorisation, formatting and document organisation for clearer review and retrieval.',
+      'Used a WhatsApp AI Agent alongside ChatGPT and Gemini AI to support routine information processing and customer communication tasks.',
+      'Reviewed AI-assisted outputs for clarity, relevance and professional suitability before using them in business workflows.',
     ],
-    stack: ['ChatGPT', 'Gemini AI', 'WhatsApp AI Agent', 'Microsoft Excel', 'Microsoft Word', 'PAS', 'CRM', 'Leadway Sales App', 'Zoom & Google Teams'],
+    stack: ['ChatGPT', 'Gemini AI', 'WhatsApp AI Agent', 'Microsoft Excel', 'Microsoft Word', 'CRM', 'PAS', 'Leadway Sales App', 'Zoom', 'Google Teams'],
   },
   {
-    id: 'learn2earn',
-    role: 'Project Student',
-    organization: 'Learn2Earn Trials',
-    location: 'Nigeria',
-    mode: 'In-Person',
-    period: 'March 2026',
-    category: 'engineering',
-    kind: 'Volunteer & Early Career',
+    id: 'learn2earn', role: 'Go Programming Project Student', organization: 'Learn2Earn Trials', location: 'Nigeria',
+    mode: 'In-Person', period: 'March 2026', category: 'engineering', kind: 'Volunteer & Early Career',
     highlights: [
-      'Proffered tested solutions for intensive piscine class engineering projects.',
-      'Collaborated in teams and quads to architect and build software projects in Go (Golang).',
-      'Participated in competitive coding hackathon challenges.',
-      'Operated Gitea, VS Code, and Terminal IDEs for version-controlled collaborative development.',
+      'Analysed programming problem statements and decomposed them into logical implementation steps.',
+      'Implemented solutions to intensive Go programming exercises using VS Code and terminal-based workflows.',
+      'Executed programs, investigated errors, debugged code and refined solutions against expected behaviour.',
+      'Collaborated in four-person engineering quads, sharing technical findings and coordinating development tasks through Gitea version control.',
+      'Participated in coding and hackathon challenges focused on structured implementation, iterative problem-solving and peer debugging.',
     ],
-    stack: ['Golang', 'Gitea', 'VS Code', 'Terminal IDE', 'Hackathons'],
+    stack: ['Golang', 'Gitea', 'VS Code', 'Terminal', 'Debugging', 'Collaborative Development'],
   },
   {
-    id: 'binance',
-    role: 'Trader & Creator',
-    organization: 'Binance Cryptocurrency Application',
-    location: 'Remote / Digital',
-    mode: 'Remote',
-    period: '2021 – 2026',
-    category: 'finance',
-    kind: 'Volunteer & Early Career',
+    id: 'google-andela', role: 'Graphics Artist / Project Intern', organization: 'Google by Andela', location: 'Remote',
+    mode: 'Remote', period: '2018–2020', category: 'engineering', kind: 'Work Experience',
     highlights: [
-      'Participated as both listener and financial analyst in live broadcasts while adhering to Binance rules and regulations.',
-      'Assisted community listeners and readers on navigating the Binance application effectively.',
-      'Contributed consistently in structured community reward events.',
+      'Collaborated on a COVID-19 Estimator initiative for the Facebook/Andela #BuildforSDG Challenge, contributing graphics and visual communication rather than claiming ownership of its predictive model.',
+      'Prepared visual communication assets supporting Facebook Developer Circles activities.',
+      'Worked within distributed project workflows using GitHub, Slack, Google Docs, Terminal and CorelDRAW.',
     ],
-    stack: ['Binance Platform', 'Financial Analysis', 'Live Broadcasts', 'Community Guidance'],
-  },
-  {
-    id: 'google-andela',
-    role: 'Graphics Artist & Project Intern',
-    organization: 'Google by Andela',
-    location: 'Remote',
-    mode: 'Remote',
-    period: '2018 – 2020',
-    category: 'engineering',
-    kind: 'Work Experience',
-    highlights: [
-      'Created backend graphics designs supporting Facebook Developer Circles initiatives.',
-      'Collaborated within a distributed engineering team to build a COVID-19 estimator.',
-      'Utilized Slack, GitHub, MS-DOS, Terminal, and CorelDraw as core collaborative SaaS and design tools.',
-      'Delivered client and community jobs through social media workflows and Google Docs.',
-    ],
-    stack: ['GitHub', 'Slack', 'CorelDraw', 'Terminal', 'Google Docs'],
-  },
-  {
-    id: 'access-bank',
-    role: 'Account Opening Agent',
-    organization: 'Owajima Amah (Access Bank Plc.)',
-    location: 'Nigeria',
-    mode: 'Contract',
-    period: '2011',
-    category: 'finance',
-    kind: 'Volunteer & Early Career',
-    highlights: [
-      'Received and managed official banking materials required for new customer account onboarding.',
-      'Collated customer documentation and redirected verified records accurately to the database manager.',
-    ],
-    stack: ['Banking Operations', 'Data Collation', 'Database Handoff'],
-  },
-  {
-    id: 'bereton-club',
-    role: 'Member, Computer Club',
-    organization: 'Bereton College',
-    location: 'Port Harcourt, Rivers State',
-    mode: 'Campus',
-    period: '2011',
-    category: 'community',
-    kind: 'Volunteer & Early Career',
-    highlights: [
-      'Practiced Microsoft Disk Operating System (MS-DOS) command-line fundamentals.',
-      'Applied PowerPoint and Corel graphics skills to design personal technical projects.',
-      'Engaged in analytical desktop games for problem-solving and mental agility.',
-    ],
-    stack: ['MS-DOS', 'PowerPoint', 'Corel Graphics'],
+    stack: ['GitHub', 'Slack', 'Google Docs', 'Terminal', 'CorelDRAW'],
   },
 ];
 
 export const SKILL_GROUPS: SkillGroup[] = [
   {
-    id: 'software-dev',
-    title: '01. Software & Web Engineering',
-    subtitle: 'Languages, databases, version control, and deployment workflows.',
-    items: [
-      'Python',
-      'Golang (Go)',
-      'JavaScript & React Native',
-      'HTML & CSS',
-      'SQL Databases',
-      'APIs & Data Structures',
-      'VS Code & Terminal IDEs',
-      'GitHub & Gitea',
-      'Web Hosting & Deployment',
-      'Debugging & Software Testing',
-    ],
+    id: 'software-dev', title: '01. Software & Application Development',
+    subtitle: 'Programming languages, web fundamentals and collaborative development tools.',
+    items: ['Python', 'Golang (Go)', 'JavaScript', 'React Native', 'HTML & CSS', 'API Concepts', 'Data Structures', 'VS Code', 'Terminal', 'GitHub & Gitea', 'Debugging', 'Software Testing'],
   },
   {
-    id: 'ai-prompting',
-    title: '02. AI Prompting & Rapid Learning',
-    subtitle: 'Modern AI-assisted development and visual comprehension.',
-    items: [
-      'Artificial Intelligence Prompting',
-      'ChatGPT, Gemini AI & WhatsApp AI Agent',
-      'AI-Assisted Content and Flyer Development',
-      'AI-Assisted Customer Information Organisation',
-      'Visual Study & Quick Learning',
-      'Problem-Sharing Collaboration',
-      'Working Under Pressure',
-    ],
+    id: 'engineering-workflow', title: '02. Engineering Workflows',
+    subtitle: 'Practical processes used across training and collaborative project work.',
+    items: ['Requirements Interpretation', 'Task Decomposition', 'Workflow Planning', 'Iterative Implementation', 'Debugging & Error Investigation', 'Testing & Validation', 'Version Control', 'Peer Collaboration'],
   },
   {
-    id: 'design-office',
-    title: '03. Visual Design & Productivity',
-    subtitle: 'Graphics tooling, editorial layouts, and team communication.',
-    items: [
-      'Adobe Creative Suite',
-      'Canva Graphics',
-      'CorelDraw',
-      'Microsoft Office & PowerPoint',
-      'Slack & Google Docs',
-      'Resume & Document Structuring',
-    ],
+    id: 'ai-productivity', title: '03. Applied AI & Business Productivity',
+    subtitle: 'AI tools applied to information, communication and business documentation.',
+    items: ['ChatGPT', 'Gemini AI', 'WhatsApp AI Agent', 'AI-Assisted Research & Drafting', 'Content Structuring', 'Promotional Flyer Development', 'Customer-Data Organisation', 'Microsoft Excel & Word'],
   },
   {
-    id: 'domain-leadership',
-    title: '04. Advisory, HSE & Leadership',
-    subtitle: 'Corporate insurance, safety standards, and client operations.',
-    items: [
-      'Insurance & Pension Consultancy',
-      'Wealth Protection Planning',
-      'Policy Administration System (PAS)',
-      'CRM & Leadway Sales App',
-      'SaaS & UCaaS (Zoom, Google Teams)',
-      'Health, Safety & Environment (HSE)',
-      'Marketing & Team Leadership',
-    ],
+    id: 'business-design', title: '04. Business Systems & Visual Communication',
+    subtitle: 'Insurance operations, customer-facing systems and digital design.',
+    items: ['CRM Workflows', 'Policy Administration System (PAS)', 'Leadway Sales App', 'Insurance & Pension Consultancy', 'CorelDRAW', 'Canva', 'Adobe Tools', 'Zoom & Google Teams'],
   },
 ];
 
 export const EDUCATION: EducationItem[] = [
-  {
-    id: 'uniport',
-    degree: 'Bachelor of Science (B.Sc.) in Microbiology',
-    institution: 'University of Port Harcourt',
-    period: '2006 – 2010',
-    location: 'Port Harcourt, Nigeria',
-  },
-  {
-    id: 'bereton-college',
-    degree: 'West African Examination Council / NECO',
-    institution: 'Bereton College',
-    period: '1998 – 2004',
-    location: 'Port Harcourt, Nigeria',
-  },
-  {
-    id: 'bereton-primary',
-    degree: 'First School Leaving Certificate',
-    institution: 'Bereton Montessori Nursery and Primary School',
-    period: '1990 – 1997',
-    location: 'Port Harcourt, Nigeria',
-  },
+  { id: 'uniport', degree: 'Bachelor of Science (B.Sc.) in Microbiology', institution: 'University of Port Harcourt', period: '2006–2010', location: 'Port Harcourt, Nigeria' },
 ];
 
 export const CERTIFICATIONS: CertificationItem[] = [
-  {
-    id: 'niit',
-    title: 'Multimedia Certificate',
-    issuer: 'National Institute of Information Technology (NIIT)',
-    year: '2025',
-    category: 'tech',
-  },
-  {
-    id: 'ciin',
-    title: 'Chartered Insurance Institute of Nigeria (CIIN)',
-    issuer: 'Chartered Insurance Institute of Nigeria',
-    year: '2022',
-    category: 'finance',
-  },
-  {
-    id: 'buildforsdg',
-    title: 'Certificate of Participation — #BuildforSDG Challenge',
-    issuer: 'Facebook / Andela',
-    year: '2020',
-    category: 'tech',
-  },
-  {
-    id: 'cyberdiplomacy',
-    title: 'CyberDiplomacy Certificate of Completion',
-    issuer: 'United Nations',
-    year: '2020',
-    category: 'tech',
-  },
-  {
-    id: 'covid-mbru',
-    title: 'COVID-19 Certificate',
-    issuer: 'Mohammed Bin Rashid University of Medicine',
-    year: '2020',
-    category: 'leadership',
-  },
-  {
-    id: 'am-abs',
-    title: 'Associate Member (Am.ABS)',
-    issuer: 'African Business School',
-    year: '2016',
-    category: 'finance',
-  },
-  {
-    id: 'hse-iii',
-    title: 'Health, Safety and Environment Certificate (HSE III)',
-    issuer: 'HSE Certification Body',
-    year: '2016',
-    category: 'leadership',
-  },
-  {
-    id: 'capm',
-    title: 'Certified Associate in Project Management (CAPM)',
-    issuer: 'Project Management Institute',
-    year: '2016',
-    category: 'leadership',
-  },
-  {
-    id: 'nysc',
-    title: 'National Youth Service Corps Certificate (NYSC)',
-    issuer: 'Federal Republic of Nigeria',
-    year: '2014',
-    category: 'leadership',
-  },
-  {
-    id: 'niger-merit',
-    title: 'Award of Merit',
-    issuer: 'Niger State Governorship Board',
-    year: '2014',
-    category: 'leadership',
-  },
-  {
-    id: 'civitas',
-    title: 'Certificate of Achievement — Project Citizen',
-    issuer: 'CIVITAS, U.S. Department of State',
-    year: '2000',
-    category: 'leadership',
-  },
+  { id: 'niit', title: 'Multimedia Certificate', issuer: 'National Institute of Information Technology (NIIT)', year: '2025', category: 'tech' },
+  { id: 'ciin', title: 'Chartered Insurance Institute of Nigeria (CIIN)', issuer: 'Chartered Insurance Institute of Nigeria', year: '2022', category: 'finance' },
+  { id: 'buildforsdg', title: 'Certificate of Participation — #BuildforSDG Challenge', issuer: 'Facebook / Andela', year: '2020', category: 'tech' },
+  { id: 'cyberdiplomacy', title: 'CyberDiplomacy Certificate of Completion', issuer: 'United Nations', year: '2020', category: 'tech' },
+  { id: 'covid-mbru', title: 'COVID-19 Certificate', issuer: 'Mohammed Bin Rashid University of Medicine', year: '2020', category: 'leadership' },
 ];
