@@ -287,6 +287,14 @@ export function ContactFooter() {
             <a href="#credentials" className="hover:text-zinc-950 transition-colors whitespace-nowrap shrink-0">
               Credentials
             </a>
+            <a
+              href="/Adoki-Maxwell-Dagogo-CV.pdf"
+              download
+              className="inline-flex items-center gap-1.5 font-semibold text-zinc-700 hover:text-[#2563EB] transition-colors whitespace-nowrap shrink-0 no-print"
+            >
+              <Download className="w-3.5 h-3.5" />
+              <span>Download CV</span>
+            </a>
             <button
               type="button"
               onClick={handleDownloadZip}

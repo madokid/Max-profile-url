@@ -1,67 +1,79 @@
-ADOKI, MAXWELL DAGOGO
-Phone: +2347031510577
-Email: maxwelladoki@yahoo.com
-Location: Port Harcourt, Rivers State, Nigeria
+ADOKI MAXWELL DAGOGO
+AI ENGINEERING CANDIDATE | PYTHON & SOFTWARE DEVELOPMENT | APPLIED AI TOOLS
 
-PROFESSIONAL SUMMARY
-To work in a challenging organization where career development is encouraged and professionalism enhanced.
-- Good collaborative skills
-- Microsoft Office / Resume compliant
-- Health Safety and Environment (HSE) skills
-- Good marketing and leadership skills
-- Software development (Python, Golang, HTML, SQL, VS Code, Terminal, GitHub, Gitea)
-- Web hosting and deployment skills
-- Ability to work under pressure with minimum supervision
-- Visual study and quick learning skills
-- Adobe and Canva graphics skills
-- Slack software compliant
-- Artificial Intelligence prompting skills
-- Debugging and software testing skills
+Port Harcourt, Rivers State, Nigeria
+Phone: +234 703 151 0577 | Email: maxwelladoki@yahoo.com
 
-WORK EXPERIENCE
-1. In-Person AI Engineering Intern — Talent Nation, Nigeria (July 2026)
-   - Learning by studying Artificial Intelligence and earning according to progression.
-   - Project-based assessment utilizing backend and frontend build tools.
-   - Problem-sharing for problem-solving techniques via interpersonal collaboration.
-   - Joined a team to build an Application Programming Interface (API) key generator.
-   - Prompting Gemini, ChatGPT, and Claude AI for learning.
-   - Utilizing Python, HTML, CSS, React Native, JavaScript, APIs, data structures, and packages.
+PROFESSIONAL PROFILE
+Technology-oriented professional with experience spanning AI engineering training, collaborative software projects, Go programming practice, corporate insurance advisory, digital sales support and visual communication. Applies Python and web-development fundamentals alongside AI productivity tools, structured customer documentation and collaborative development workflows. Brings a B.Sc. in Microbiology, client-facing business experience and a practical, project-based approach to technical problem-solving.
 
-2. Hybrid Insurance Advisor & Client Acquisition Officer — Leadway Assurance Ltd., Rivers State (2021 – Present)
-   - Embarked on corporate sales of Insurance policies and pension plans.
-   - Rendered technical assistance on how to use the Leadway Sales Application.
-   - Utilized CRM tools for product showcase to prospects.
-   - Utilized Policy Administration System (PAS), SaaS, Cloud-based UCaaS (Zoom, Google Teams), and Leadway Sales App.
-   - Engaged in wealth protection planning for key clients and general pension/insurance consultancy.
+TECHNICAL SKILLS
+Programming & Web: Python, Golang (Go), JavaScript, React Native, HTML, CSS, SQL fundamentals, APIs, data structures.
+Developer Tools: VS Code, Terminal, GitHub, Gitea, debugging, software testing, web hosting and deployment.
+Applied AI Tools: ChatGPT, Gemini AI, Claude (learning support), WhatsApp AI Agent; AI-assisted drafting, information organisation and technical learning.
+Data & Office: Microsoft Excel, Microsoft Word, PowerPoint, Google Docs; structured customer-data organisation and documentation.
+Design & Collaboration: CorelDraw, Canva, Adobe tools, Slack, Zoom, Google Teams.
+Business Systems: Leadway Sales App, CRM tools, Policy Administration System (PAS), SaaS and UCaaS workflows.
 
-3. Remote Graphics Artist / Project Intern — Google by Andela (2018 – 2020)
-   - Participated in backend graphics designs for Facebook Developer Circles.
-   - Collaborated in a team to build a COVID-19 estimator.
-   - Utilized Slack, GitHub, MS-DOS, Terminal, CorelDraw, social media, and Google Docs.
+PROFESSIONAL EXPERIENCE
 
-VOLUNTEER & EARLY WORK EXPERIENCE
-- Trader / Creator — Binance Cryptocurrency Application (2021 – 2026)
-- Project Student — Learn2Earn Trials, Nigeria (March 2026): Go programming language, Gitea, VS Code, Terminal IDEs, hackathons
-- Account Opening Agent (Contract) — Owajima Amah (Access Bank Plc.) (2011)
-- Member, Computer Club — Bereton College, Port Harcourt, Rivers State (2011)
+AI ENGINEERING INTERN | TALENT NATION, NIGERIA
+In-Person | July 2026
+- Participated in AI engineering study and progression-based practical assessments covering backend and frontend build tools.
+- Worked collaboratively to analyse technical tasks, share problem-solving approaches and resolve engineering challenges.
+- Joined a team project to build an Application Programming Interface (API) key generator.
+- Used Python, JavaScript, React Native, HTML, CSS, APIs, data structures and software packages during practical learning tasks.
+- Used Gemini, ChatGPT and Claude as AI-assisted learning and problem-solving aids.
+- Experience is described as collaborative project participation; specific individual API-generator implementation responsibilities are not claimed here.
+
+INSURANCE ADVISOR & CLIENT ACQUISITION OFFICER | LEADWAY ASSURANCE LTD.
+Hybrid | Rivers State, Nigeria | 2021–Present
+- Conduct corporate sales and client acquisition for insurance policies and pension plans; support wealth-protection planning and consultancy.
+- Provide technical assistance to colleagues and clients using the Leadway Sales Application and CRM-based product-presentation workflows.
+- Use ChatGPT and Gemini AI to assist with drafting and refining promotional copy and flyer content for insurance-product communication.
+- Use ChatGPT, Gemini AI and a WhatsApp AI Agent to support routine information processing and customer communication.
+- Organise complex customer information into structured Microsoft Excel spreadsheets and Word documents for clearer documentation, review and retrieval.
+- Work with the Policy Administration System (PAS), Leadway Sales App, CRM tools, Zoom and Google Teams in hybrid client-service workflows.
+
+GRAPHICS ARTIST / PROJECT INTERN | GOOGLE BY ANDELA
+Remote | 2018–2020
+- Collaborated with a team on a COVID-19 estimator project for the Facebook/Andela #BuildforSDG Challenge.
+- Contributed graphics and visual communication work supporting Facebook Developer Circles.
+- Used Slack, GitHub, MS-DOS, Terminal, CorelDraw, social media workflows and Google Docs.
+- Contributions are represented as collaborative project and graphics work; no individual ownership of the estimator's predictive model is claimed.
+
+PROJECT STUDENT | LEARN2EARN TRIALS
+Nigeria | March 2026
+- Completed project-based Go (Golang) programming practice and participated in collaborative hackathon challenges.
+- Worked in four-person engineering quads using Gitea version control, VS Code and terminal-based development workflows.
+- Practised modular problem-solving, debugging and peer collaboration.
+
+ADDITIONAL EXPERIENCE
+Account Opening Agent (Contract) — Owajima Amah (Access Bank Plc.), 2011
+- Collated customer onboarding documents and handed verified records to the database manager.
+Member, Computer Club — Bereton College, 2011
+Trader / Creator — Binance Cryptocurrency Application, 2021–2026
+
+SELECTED PROJECTS
+- API Key Generator — Collaborative team project at Talent Nation, July 2026.
+- Go Language Piscine & Hackathon Quads — Learn2Earn Trials, March 2026.
+- COVID-19 Estimator & #BuildforSDG Graphics — Google by Andela / Facebook Developer Circles, 2018–2020.
 
 EDUCATION
-- B.Sc. in Microbiology — University of Port Harcourt (2006 – 2010)
-- West African Examination Council / NECO — Bereton College, Port Harcourt (1998 – 2004)
-- First School Leaving Certificate — Bereton Montessori Nursery and Primary School, PHC (1990 – 1997)
+B.Sc. Microbiology — University of Port Harcourt, 2006–2010.
 
-PROFESSIONAL TRAININGS / CERTIFICATIONS
-- Multimedia Certificate, NIIT (2025)
-- Chartered Insurance Institute of Nigeria (CIIN) (2022)
-- Certificate of Participation, Facebook/Andela #BuildforSDG Challenge (2020)
-- CyberDiplomacy Certificate of Completion, United Nations (2020)
-- COVID-19 Certificate, Mohammed Bin Rashid University of Medicine (2020)
-- Associate Member African Business School (Am.ABS) (2016)
-- Health Safety and Environment Certificate (HSE III) (2016)
-- Certified Associate in Project Management (CAPM) (2016)
-- National Youth Service Corps Certificate (NYSC) (2014)
-- Award of Merit, Niger State Governorship Board (2014)
-- Certificate of Achievement, Project Citizen (CIVITAS, US Dept. of State) (2000)
+CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+- Multimedia Certificate — NIIT, 2025.
+- Chartered Insurance Institute of Nigeria (CIIN), 2022.
+- Certificate of Participation — Facebook/Andela #BuildforSDG Challenge, 2020.
+- CyberDiplomacy Certificate of Completion — United Nations, 2020.
+- COVID-19 Certificate — Mohammed Bin Rashid University of Medicine, 2020.
+- Associate Member (Am.ABS) — African Business School, 2016.
+- Health, Safety & Environment (HSE III), 2016.
+- Certified Associate in Project Management (CAPM), 2016.
+- National Youth Service Corps (NYSC), 2014.
+- Award of Merit — Niger State Governorship Board, 2014.
+- Project Citizen (CIVITAS / U.S. Department of State), 2000.
 
 REFERENCES
 Available upon request.
